@@ -1,0 +1,10 @@
+Artificial Intelligence (AI) is the simulation of human intelligence by machines.
+Machine Learning is a subset of AI where systems learn patterns from data without explicit programming.
+Deep Learning uses neural networks with many layers to model complex patterns in large datasets.
+Natural Language Processing (NLP) enables computers to understand, interpret, and generate human language.
+Large Language Models (LLMs) are trained on vast text corpora and can perform diverse language tasks.
+Retrieval-Augmented Generation (RAG) enhances LLMs by supplying relevant external documents at query time.
+Computer Vision allows machines to interpret and analyze visual information from images and video.
+Reinforcement Learning trains agents through rewards and penalties based on their actions in an environment.
+AI ethics covers fairness, transparency, privacy, and accountability in the design and deployment of AI systems.
+Generative AI can create new content such as text, images, audio, and code from learned data patterns.
